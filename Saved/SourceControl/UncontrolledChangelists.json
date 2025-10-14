@@ -1,0 +1,22 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/Dantx/Documents/Unreal Projects/Project_Jump/Content/BP_launcherPlattaform.uasset",
+				"C:/Users/Dantx/Documents/Unreal Projects/Project_Jump/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/KH/FLD1WXHWYJDDHWVYE4117I.uasset",
+				"C:/Users/Dantx/Documents/Unreal Projects/Project_Jump/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/HY/Q7CPP7VHOXBAMAJI90W626.uasset",
+				"C:/Users/Dantx/Documents/Unreal Projects/Project_Jump/Content/Blueprints/BP_launcherPlattaform.uasset",
+				"C:/Users/Dantx/Documents/Unreal Projects/Project_Jump/Content/Audio/Mario_Jump_-_Gaming_Sound_Effect__HD_.uasset",
+				"C:/Users/Dantx/Documents/Unreal Projects/Project_Jump/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/J5/YWESG53FAHQVWXX5Y2PRG9.uasset",
+				"C:/Users/Dantx/Documents/Unreal Projects/Project_Jump/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/R9/PJGQ8U52QZXR57T0AYCEW1.uasset",
+				"C:/Users/Dantx/Documents/Unreal Projects/Project_Jump/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/M1/6Y0PR95KV68O612MHE1KNC.uasset",
+				"C:/Users/Dantx/Documents/Unreal Projects/Project_Jump/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/A/ID/NKT8L8M0QWQ9QID9SFOAL1.uasset",
+				"C:/Users/Dantx/Documents/Unreal Projects/Project_Jump/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/IB/OLOWHL0XJ5DF1TQTRRC44E.uasset",
+				"C:/Users/Dantx/Documents/Unreal Projects/Project_Jump/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/3G/QWBDW6F4DJLI4OPXG9HG0T.uasset"
+			]
+		}
+	]
+}
